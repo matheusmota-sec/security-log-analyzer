@@ -1,0 +1,20 @@
+===== SECURITY REPORT =====
+
+Total de eventos: 12968
+Falhas de login: 1968
+
+Usuário com mais falhas:
+admin (257)
+
+IP com mais falhas:
+10.0.0.88 (295)
+
+Possíveis ataques:
+ALERTA -> IP 10.0.0.120 registrou 267 falhas
+ALERTA -> IP 192.168.1.15 registrou 273 falhas
+ALERTA -> IP 192.168.1.20 registrou 291 falhas
+ALERTA -> IP 192.168.1.10 registrou 280 falhas
+ALERTA -> IP 192.168.1.25 registrou 292 falhas
+ALERTA -> IP 10.0.0.50 registrou 255 falhas
+ALERTA -> IP 10.0.0.88 registrou 295 falhas
+ALERTA -> IP 10.0.0.200 registrou 15 falhas
