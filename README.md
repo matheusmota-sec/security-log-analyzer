@@ -47,7 +47,7 @@ O analisador processa cada linha do arquivo `logs/auth.log` para extrair métric
 
 1. **Clone o repositório:**
    ~~~bash
-   git clone [https://github.com/seu-usuario/seu-repositorio.git](https://github.com/seu-usuario/seu-repositorio.git)
+   git clone (https://github.com/matheusmota-sec/security-log-analyzer.git)
    cd seu-repositorio
    ~~~
 
